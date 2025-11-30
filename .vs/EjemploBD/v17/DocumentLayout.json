@@ -1,0 +1,128 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\santi\\Downloads\\EjemploBD\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0795FED2-DD85-465F-ABA2-C8543BDA68F0}|EjemploBD.csproj|c:\\users\\santi\\downloads\\ejemplobd\\models\\ruta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0795FED2-DD85-465F-ABA2-C8543BDA68F0}|EjemploBD.csproj|solutionrelative:models\\ruta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0795FED2-DD85-465F-ABA2-C8543BDA68F0}|EjemploBD.csproj|c:\\users\\santi\\downloads\\ejemplobd\\controllers\\rutascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0795FED2-DD85-465F-ABA2-C8543BDA68F0}|EjemploBD.csproj|solutionrelative:controllers\\rutascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0795FED2-DD85-465F-ABA2-C8543BDA68F0}|EjemploBD.csproj|c:\\users\\santi\\downloads\\ejemplobd\\models\\estudiante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0795FED2-DD85-465F-ABA2-C8543BDA68F0}|EjemploBD.csproj|solutionrelative:models\\estudiante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0795FED2-DD85-465F-ABA2-C8543BDA68F0}|EjemploBD.csproj|c:\\users\\santi\\downloads\\ejemplobd\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0795FED2-DD85-465F-ABA2-C8543BDA68F0}|EjemploBD.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0795FED2-DD85-465F-ABA2-C8543BDA68F0}|EjemploBD.csproj|c:\\users\\santi\\downloads\\ejemplobd\\models\\asistencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0795FED2-DD85-465F-ABA2-C8543BDA68F0}|EjemploBD.csproj|solutionrelative:models\\asistencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0795FED2-DD85-465F-ABA2-C8543BDA68F0}|EjemploBD.csproj|c:\\users\\santi\\downloads\\ejemplobd\\controllers\\asistenciascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0795FED2-DD85-465F-ABA2-C8543BDA68F0}|EjemploBD.csproj|solutionrelative:controllers\\asistenciascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 474,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Estudiante.cs",
+              "DocumentMoniker": "C:\\Users\\santi\\Downloads\\EjemploBD\\Models\\Estudiante.cs",
+              "RelativeDocumentMoniker": "Models\\Estudiante.cs",
+              "ToolTip": "C:\\Users\\santi\\Downloads\\EjemploBD\\Models\\Estudiante.cs",
+              "RelativeToolTip": "Models\\Estudiante.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T21:36:41.39Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\santi\\Downloads\\EjemploBD\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\santi\\Downloads\\EjemploBD\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAADAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-30T21:34:02.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RutasController.cs",
+              "DocumentMoniker": "C:\\Users\\santi\\Downloads\\EjemploBD\\Controllers\\RutasController.cs",
+              "RelativeDocumentMoniker": "Controllers\\RutasController.cs",
+              "ToolTip": "C:\\Users\\santi\\Downloads\\EjemploBD\\Controllers\\RutasController.cs",
+              "RelativeToolTip": "Controllers\\RutasController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAgwDsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T21:30:08.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Ruta.cs",
+              "DocumentMoniker": "C:\\Users\\santi\\Downloads\\EjemploBD\\Models\\Ruta.cs",
+              "RelativeDocumentMoniker": "Models\\Ruta.cs",
+              "ToolTip": "C:\\Users\\santi\\Downloads\\EjemploBD\\Models\\Ruta.cs*",
+              "RelativeToolTip": "Models\\Ruta.cs*",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA1wBAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T21:29:59.112Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 166,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Asistencia.cs",
+              "DocumentMoniker": "C:\\Users\\santi\\Downloads\\EjemploBD\\Models\\Asistencia.cs",
+              "RelativeDocumentMoniker": "Models\\Asistencia.cs",
+              "ToolTip": "C:\\Users\\santi\\Downloads\\EjemploBD\\Models\\Asistencia.cs",
+              "RelativeToolTip": "Models\\Asistencia.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAswCMAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T20:55:17.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AsistenciasController.cs",
+              "DocumentMoniker": "C:\\Users\\santi\\Downloads\\EjemploBD\\Controllers\\AsistenciasController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AsistenciasController.cs",
+              "ToolTip": "C:\\Users\\santi\\Downloads\\EjemploBD\\Controllers\\AsistenciasController.cs",
+              "RelativeToolTip": "Controllers\\AsistenciasController.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAA0wBkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T20:25:54.024Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+﻿@model EjemploBD.Models.Asistencia
+
+@{
+    ViewData["Title"] = "Create";
+}
+
+<h1>Create</h1>
+
+<h4>Asistencia</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Create">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <label asp-for="FkEstudiante" class="control-label"></label>
+                <select asp-for="FkEstudiante" class ="form-control" asp-items="ViewBag.FkEstudiante"></select>
+            </div>
+            <div class="form-group">
+                <label asp-for="FkColegio" class="control-label"></label>
+                <select asp-for="FkColegio" class ="form-control" asp-items="ViewBag.FkColegio"></select>
+            </div>
+            <div class="form-group">
+                <label asp-for="Fecha" class="control-label"></label>
+                <input asp-for="Fecha" class="form-control" />
+                <span asp-validation-for="Fecha" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="HoraRegistro" class="control-label"></label>
+                <input asp-for="HoraRegistro" class="form-control" />
+                <span asp-validation-for="HoraRegistro" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="TipoRecorrido" class="control-label"></label>
+                <input asp-for="TipoRecorrido" class="form-control" />
+                <span asp-validation-for="TipoRecorrido" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="EstadoAsistencia" class="control-label"></label>
+                <input asp-for="EstadoAsistencia" class="form-control" />
+                <span asp-validation-for="EstadoAsistencia" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Observaciones" class="control-label"></label>
+                <input asp-for="Observaciones" class="form-control" />
+                <span asp-validation-for="Observaciones" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="FkMonitor" class="control-label"></label>
+                <select asp-for="FkMonitor" class ="form-control" asp-items="ViewBag.FkMonitor"></select>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

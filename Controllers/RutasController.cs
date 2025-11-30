@@ -1,0 +1,163 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading.Tasks;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Mvc.Rendering;
+using Microsoft.EntityFrameworkCore;
+using EjemploBD.Models;
+
+namespace EjemploBD.Controllers
+{
+    public class RutasController : Controller
+    {
+        private readonly CiempiesDbContext _context;
+
+        public RutasController(CiempiesDbContext context)
+        {
+            _context = context;
+        }
+
+        // GET: Rutas
+        public async Task<IActionResult> Index()
+        {
+            var ciempiesDbContext = _context.Rutas.Include(r => r.FkZonaNavigation);
+            return View(await ciempiesDbContext.ToListAsync());
+        }
+
+        // GET: Rutas/Details/5
+        public async Task<IActionResult> Details(long? id)
+        {
+            if (id == null)
+            {
+                return NotFound();
+            }
+
+            var ruta = await _context.Rutas
+                .Include(r => r.FkZonaNavigation)
+                .FirstOrDefaultAsync(m => m.Id == id);
+            if (ruta == null)
+            {
+                return NotFound();
+            }
+
+            return View(ruta);
+        }
+
+        // GET: Rutas/Create
+        public IActionResult Create()
+        {
+            ViewData["FkZona"] = new SelectList(_context.Zonas, "Id", "Id");
+            return View();
+        }
+
+        // POST: Rutas/Create
+        // To protect from overposting attacks, enable the specific properties you want to bind to.
+        // For more details, see http://go.microsoft.com/fwlink/?LinkId=317598.
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> Create([Bind("Id,NombreRuta,TipoRuta,FkZona,Activa")] Ruta ruta)
+        {
+            if (ModelState.IsValid)
+            {
+                _context.Add(ruta);
+                await _context.SaveChangesAsync();
+                return RedirectToAction(nameof(Index));
+            }
+            ViewData["FkZona"] = new SelectList(_context.Zonas, "Id", "Id", ruta.FkZona);
+            return View(ruta);
+        }
+
+        // GET: Rutas/Edit/5
+        public async Task<IActionResult> Edit(long? id)
+        {
+            if (id == null)
+            {
+                return NotFound();
+            }
+
+            var ruta = await _context.Rutas.FindAsync(id);
+            if (ruta == null)
+            {
+                return NotFound();
+            }
+            ViewData["FkZona"] = new SelectList(_context.Zonas, "Id", "Id", ruta.FkZona);
+            return View(ruta);
+        }
+
+        // POST: Rutas/Edit/5
+        // To protect from overposting attacks, enable the specific properties you want to bind to.
+        // For more details, see http://go.microsoft.com/fwlink/?LinkId=317598.
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> Edit(long id, [Bind("Id,NombreRuta,TipoRuta,FkZona,Activa")] Ruta ruta)
+        {
+            if (id != ruta.Id)
+            {
+                return NotFound();
+            }
+
+            if (ModelState.IsValid)
+            {
+                try
+                {
+                    _context.Update(ruta);
+                    await _context.SaveChangesAsync();
+                }
+                catch (DbUpdateConcurrencyException)
+                {
+                    if (!RutaExists(ruta.Id))
+                    {
+                        return NotFound();
+                    }
+                    else
+                    {
+                        throw;
+                    }
+                }
+                return RedirectToAction(nameof(Index));
+            }
+            ViewData["FkZona"] = new SelectList(_context.Zonas, "Id", "Id", ruta.FkZona);
+            return View(ruta);
+        }
+
+        // GET: Rutas/Delete/5
+        public async Task<IActionResult> Delete(long? id)
+        {
+            if (id == null)
+            {
+                return NotFound();
+            }
+
+            var ruta = await _context.Rutas
+                .Include(r => r.FkZonaNavigation)
+                .FirstOrDefaultAsync(m => m.Id == id);
+            if (ruta == null)
+            {
+                return NotFound();
+            }
+
+            return View(ruta);
+        }
+
+        // POST: Rutas/Delete/5
+        [HttpPost, ActionName("Delete")]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> DeleteConfirmed(long id)
+        {
+            var ruta = await _context.Rutas.FindAsync(id);
+            if (ruta != null)
+            {
+                _context.Rutas.Remove(ruta);
+            }
+
+            await _context.SaveChangesAsync();
+            return RedirectToAction(nameof(Index));
+        }
+
+        private bool RutaExists(long id)
+        {
+            return _context.Rutas.Any(e => e.Id == id);
+        }
+    }
+}
